@@ -1,0 +1,12 @@
+{
+  "description": "Fixed offline evaluation tasks for Sam AI Phase 1. Demo provider, dry-run mode, fake screen. These measure parser/planner-loop behaviour, not real Windows clicking.",
+  "tasks": [
+    {"id": "instant-scroll", "text": "scroll down", "mode": "dry-run", "provider": "demo"},
+    {"id": "instant-hinglish-scroll", "text": "neeche scroll karo", "mode": "dry-run", "provider": "demo"},
+    {"id": "instant-next-tab", "text": "next tab", "mode": "dry-run", "provider": "demo"},
+    {"id": "instant-type", "text": "type hello world", "mode": "dry-run", "provider": "demo"},
+    {"id": "demo-open-notepad", "text": "open notepad please", "mode": "dry-run", "provider": "demo"},
+    {"id": "demo-search", "text": "search for data analyst jobs", "mode": "dry-run", "provider": "demo"},
+    {"id": "guide-export", "text": "show me the export button", "mode": "guide", "provider": "demo"}
+  ]
+}

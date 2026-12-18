@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Sam AI architecture">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#475569"/></marker></defs>
+  <rect width="1200" height="360" rx="24" fill="#f8fafc"/>
+  <text x="600" y="48" text-anchor="middle" font-family="Segoe UI, Arial" font-size="30" font-weight="800" fill="#0f172a">How Sam AI works</text>
+  <g font-family="Segoe UI, Arial" text-anchor="middle">
+    <g><rect x="36" y="118" width="160" height="104" rx="18" fill="#fef3c7"/><text x="116" y="158" font-size="21" font-weight="800" fill="#92400e">You talk</text><text x="116" y="188" font-size="16" fill="#78350f">text now, voice</text><text x="116" y="210" font-size="16" fill="#78350f">in Phase 2</text></g>
+    <g><rect x="238" y="118" width="160" height="104" rx="18" fill="#dcfce7"/><text x="318" y="158" font-size="21" font-weight="800" fill="#166534">Instant?</text><text x="318" y="188" font-size="16" fill="#14532d">scroll, tab, zoom</text><text x="318" y="210" font-size="16" fill="#14532d">no model call</text></g>
+    <g><rect x="440" y="118" width="160" height="104" rx="18" fill="#e0e7ff"/><text x="520" y="158" font-size="21" font-weight="800" fill="#3730a3">See screen</text><text x="520" y="188" font-size="16" fill="#312e81">screenshot + UI</text><text x="520" y="210" font-size="16" fill="#312e81">Automation tree</text></g>
+    <g><rect x="642" y="118" width="160" height="104" rx="18" fill="#fae8ff"/><text x="722" y="158" font-size="21" font-weight="800" fill="#86198f">Gemini plans</text><text x="722" y="188" font-size="16" fill="#701a75">one strict JSON</text><text x="722" y="210" font-size="16" fill="#701a75">action per step</text></g>
+    <g><rect x="844" y="118" width="160" height="104" rx="18" fill="#ffe4e6"/><text x="924" y="158" font-size="21" font-weight="800" fill="#9f1239">Safety gate</text><text x="924" y="188" font-size="16" fill="#881337">send / delete / pay</text><text x="924" y="210" font-size="16" fill="#881337">needs approval</text></g>
+    <g><rect x="1018" y="118" width="146" height="104" rx="18" fill="url(#g)"/><text x="1091" y="158" font-size="21" font-weight="800" fill="#ffffff">Windows acts</text><text x="1091" y="188" font-size="16" fill="#e0f2fe">click, type, scroll</text><text x="1091" y="210" font-size="16" fill="#e0f2fe">then verify</text></g>
+    <g stroke="#475569" stroke-width="4"><line x1="200" y1="170" x2="232" y2="170" marker-end="url(#arrow)"/><line x1="402" y1="170" x2="434" y2="170" marker-end="url(#arrow)"/><line x1="604" y1="170" x2="636" y2="170" marker-end="url(#arrow)"/><line x1="806" y1="170" x2="838" y2="170" marker-end="url(#arrow)"/><line x1="1008" y1="170" x2="1012" y2="170" marker-end="url(#arrow)"/></g>
+    <rect x="330" y="268" width="540" height="52" rx="26" fill="#0f172a"/>
+    <text x="600" y="301" font-size="19" font-weight="700" fill="#ffffff">Every run logged locally: success, latency, steps, failures, safety blocks</text>
+  </g>
+</svg>

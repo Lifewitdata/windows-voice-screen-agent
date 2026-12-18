@@ -1,0 +1,12 @@
+.env
+runs/
+eval/results.json
+eval/results.jsonl
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/

@@ -1,0 +1,10 @@
+# Sam AI Phase 1 dependencies
+google-genai>=1.0
+python-dotenv>=1.0
+Pillow>=10.0
+# Windows-only screen/input/UI Automation libraries
+pyautogui>=0.9.54; sys_platform == "win32"
+mss>=9.0; sys_platform == "win32"
+pynput>=1.7; sys_platform == "win32"
+uiautomation>=2.0; sys_platform == "win32"
+pywinauto>=0.6.8; sys_platform == "win32"

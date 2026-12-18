@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sam-ai"
+version = "0.1.0"
+description = "Sam AI - a Windows-first voice + screen agent with agent analytics"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "google-genai>=1.0",
+    "python-dotenv>=1.0",
+    "Pillow>=10.0",
+]
+
+[project.optional-dependencies]
+windows = [
+    "pyautogui>=0.9.54; sys_platform == 'win32'",
+    "mss>=9.0; sys_platform == 'win32'",
+    "pynput>=1.7; sys_platform == 'win32'",
+    "uiautomation>=2.0; sys_platform == 'win32'",
+    "pywinauto>=0.6.8; sys_platform == 'win32'",
+]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+sam-ai = "sam_ai.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

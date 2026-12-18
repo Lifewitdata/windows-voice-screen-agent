@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Sam AI hero banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/><stop offset="0.55" stop-color="#312e81"/><stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <circle cx="1040" cy="70" r="150" fill="#22d3ee" opacity="0.18"/>
+  <circle cx="120" cy="380" r="170" fill="#ec4899" opacity="0.16"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="64" y="54" width="218" height="38" rx="19" fill="#ffffff" opacity="0.14"/>
+    <text x="88" y="80" font-size="19" font-weight="700" fill="#e0f2fe">WINDOWS-FIRST AGENT</text>
+    <text x="64" y="168" font-size="76" font-weight="800" fill="#ffffff">Sam AI</text>
+    <text x="66" y="222" font-size="34" font-weight="700" fill="url(#accent)">Talk. It clicks.</text>
+    <text x="66" y="272" font-size="24" fill="#e2e8f0">Voice + screen agent for Windows, with safety gate,</text>
+    <text x="66" y="306" font-size="24" fill="#e2e8f0">UI Automation grounding and agent analytics.</text>
+    <g font-size="19" font-weight="700">
+      <rect x="64" y="336" width="168" height="42" rx="21" fill="#f59e0b"/><text x="88" y="364" fill="#111827">Dry-run first</text>
+      <rect x="248" y="336" width="150" height="42" rx="21" fill="#22d3ee"/><text x="276" y="364" fill="#082f49">Gemini vision</text>
+      <rect x="414" y="336" width="170" height="42" rx="21" fill="#a78bfa"/><text x="442" y="364" fill="#1e1b4b">Analytics built in</text>
+    </g>
+  </g>
+  <g transform="translate(790,86)">
+    <rect width="330" height="250" rx="22" fill="#ffffff" opacity="0.96"/>
+    <rect width="330" height="44" rx="22" fill="#e0e7ff"/>
+    <circle cx="28" cy="22" r="8" fill="#ef4444"/><circle cx="54" cy="22" r="8" fill="#f59e0b"/><circle cx="80" cy="22" r="8" fill="#22c55e"/>
+    <rect x="28" y="70" width="274" height="42" rx="12" fill="#f1f5f9"/>
+    <text x="44" y="98" font-family="Segoe UI, Arial" font-size="19" fill="#334155">Search data analyst jobs</text>
+    <rect x="196" y="132" width="106" height="44" rx="12" fill="#4f46e5"/>
+    <text x="222" y="161" font-family="Segoe UI, Arial" font-size="20" font-weight="700" fill="#ffffff">Search</text>
+    <path d="M238 188 L282 232 L258 236 L270 262 L252 270 L240 244 L222 260 Z" fill="#111827" stroke="#ffffff" stroke-width="4"/>
+    <circle cx="238" cy="188" r="16" fill="none" stroke="#ec4899" stroke-width="5"/>
+  </g>
+</svg>

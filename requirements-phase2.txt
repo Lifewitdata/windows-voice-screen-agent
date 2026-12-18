@@ -1,0 +1,6 @@
+# Sam AI Phase 2 optional dependencies: voice recording + floating overlay
+sounddevice>=0.4
+PySide6>=6.6
+numpy>=1.26
+pyttsx3>=2.90
+faster-whisper>=1.0
