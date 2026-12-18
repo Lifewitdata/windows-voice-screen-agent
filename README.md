@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Sam AI" width="100%">
+<img src="assets/hero.svg" alt="Windows Voice Screen Agent" width="100%">
 
-# Sam AI
+# Windows Voice Screen Agent
 
 ### Windows-first voice + screen agent with agent analytics
 
-Speak or type. Sam AI plans with a model, acts through Windows UI Automation
+Speak or type. The agent plans with a model, acts through Windows UI Automation
 and the mouse/keyboard, verifies, and records every run for analytics.
 
 ![tests](https://img.shields.io/badge/tests-53%20passed-22c55e?style=for-the-badge)
@@ -27,7 +27,7 @@ and the mouse/keyboard, verifies, and records every run for analytics.
 - Dry-run screen planning, Guide/Background modes, Private one-app capture.
 - Gemini quota 429 and Groq vision 429 both fall back automatically; dry-run kept working.
 - Replay example: Bhopal to Ujjain search entered, Drive mode, success in 1 step, 7,427 ms.
-- `SamAI.exe` built with PyInstaller (`dist/SamAI/SamAI.exe`).
+- `SamAI.exe` (app name inside) built with PyInstaller (`dist/SamAI/SamAI.exe`).
 
 ## Features
 
